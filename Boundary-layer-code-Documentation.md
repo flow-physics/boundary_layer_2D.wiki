@@ -1,5 +1,3 @@
-# Boundary layer code Documentation
-
 This wiki describes the algorithm and usage of the FORTRAN program \texttt{blcode.f90} to solve the two-dimensional incompressible boundary layer equations. The formulation is based on the book _Computational Fluid Dynamics for Engineers_ by _T.Cebeci, et.al.(2005)._ The program solves for both laminar and turbulent boundary layers (using Cebeci-Smith model).
 
 - Introduction
